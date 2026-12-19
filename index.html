@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Eventfolio · Application tracker</title>
+<style>*{box-sizing:border-box} :root{font-family:Inter,"Segoe UI",Arial,sans-serif;color:#202b35;background:#f7f5ef;font-synthesis:none;--ink:#202b35;--muted:#68737b;--accent:#d8522c;--line:#deded5;--paper:#fffefa}body{margin:0}header{border-bottom:1px solid var(--line);background:#fffefa}.nav{max-width:1120px;margin:auto;height:72px;display:flex;align-items:center;justify-content:space-between;padding:0 32px}.brand{display:flex;align-items:center;gap:11px;font-size:23px;font-weight:750;letter-spacing:-1.2px}.logo{width:37px;height:37px;border-radius:12px;background:#d8522c;color:white;display:grid;place-items:center}.logo svg{width:25px}.local{font-size:13px;color:#56636b;display:flex;align-items:center;gap:8px}.local i{width:8px;height:8px;border-radius:50%;background:#54816a}main{max-width:1000px;margin:auto;padding:57px 32px 80px}.eyebrow{font-size:11px;font-weight:750;letter-spacing:2px;color:#b2492d;display:flex;align-items:center;gap:9px}.eyebrow span{height:2px;width:23px;background:#d8522c}h1{font-family:Georgia,"Times New Roman",serif;font-size:clamp(43px,6vw,72px);font-weight:500;letter-spacing:-3.8px;line-height:1.07;margin:15px 0 10px}h1 span{color:var(--accent)}.intro p{color:var(--muted);font-size:18px;margin:0;line-height:1.5}.import{margin-top:35px;border:1px solid #e4d8c8;background:#fffaf1;border-radius:19px;padding:25px;display:flex;gap:18px;box-shadow:0 3px 0 #e9e3d8}.import-icon{width:44px;height:44px;flex:none;border-radius:13px;background:#f8dfcf;color:#b84928;display:grid;place-items:center}.import-icon svg{width:24px}.import-body{flex:1;min-width:0}h2{font-size:23px;letter-spacing:-.8px;margin:0;font-weight:700}.import p{font-size:15px;color:var(--muted);margin:5px 0 16px}form#link-form{display:flex;gap:9px}input,select,textarea{font:inherit;color:var(--ink);border:1px solid #d4d8d4;background:#fff;border-radius:9px;padding:11px 12px;min-width:0;outline:none}input:focus,select:focus,textarea:focus{border-color:#d8522c;box-shadow:0 0 0 3px #d8522c20}#url{flex:1;font-size:15px}button{font:inherit;cursor:pointer;border:0;font-weight:650}#import-btn,.primary{background:var(--accent);color:white;border-radius:9px;padding:12px 18px;white-space:nowrap}button:hover{filter:brightness(.95)}button:disabled{opacity:.65;cursor:wait}#import-btn b{margin-left:7px}#message{font-size:13px;color:#9b4329}#message:not(:empty){margin-top:10px}.collection{margin-top:48px}.section-head,.dialog-head,.actions{display:flex;align-items:center;justify-content:space-between;gap:12px}.muted{color:#717a7e;font-size:10px;letter-spacing:1.8px;margin-bottom:7px}.section-head h2{font-family:Georgia,serif;font-size:34px;font-weight:500;letter-spacing:-1.3px}.section-head h2 span{font-family:"Segoe UI",sans-serif;font-size:13px;vertical-align:middle;letter-spacing:0;border:1px solid #dddcd3;border-radius:20px;padding:3px 9px;color:#59636b;background:#eeece5}.text-btn{background:transparent;color:#a74429;padding:8px 0;font-size:14px}.empty{margin-top:20px;min-height:225px;border:1px dashed #cccfc5;border-radius:18px;background:#fffefa;display:flex;align-items:center;justify-content:center;flex-direction:column;text-align:center;padding:25px}.empty svg{width:76px;height:68px;margin-bottom:9px}.empty h3{font-size:19px;margin:0 0 6px;letter-spacing:-.5px}.empty p{font-size:14px;color:var(--muted);margin:0;line-height:1.5}.event{background:var(--paper);border:1px solid var(--line);border-radius:16px;margin-top:15px;padding:22px}.event-top{display:flex;justify-content:space-between;gap:12px;align-items:flex-start}.event h3{font-size:21px;margin:0 0 8px;letter-spacing:-.6px}.badge{font-size:12px;color:#395848;background:#e3eee4;padding:5px 10px;border-radius:20px;white-space:nowrap}.meta{color:var(--muted);font-size:14px;line-height:1.7}.summary{background:#f4f2e9;border-radius:10px;padding:13px 15px;margin-top:14px;font-size:14px;line-height:1.5}.summary strong{display:block;color:#995035;font-size:11px;letter-spacing:1.3px;margin-bottom:4px}.card-actions{display:flex;gap:18px;margin-top:12px;align-items:center}.card-actions a{color:#a74429;font-size:14px;text-decoration:none;font-weight:650}dialog{border:1px solid var(--line);border-radius:18px;width:min(560px,calc(100% - 28px));max-height:90vh;background:var(--paper);color:var(--ink);padding:24px;box-shadow:0 20px 80px #202b3540}dialog::backdrop{background:#202b3560}.dialog-head{margin-bottom:17px}.close{background:#efeee7;color:var(--ink);width:34px;height:34px;border-radius:50%;font-size:24px;line-height:1}#edit-form label{display:flex;flex-direction:column;gap:5px;font-size:13px;font-weight:650;margin-bottom:12px}#edit-form input,#edit-form select,#edit-form textarea{font-size:14px;font-weight:400;width:100%}.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.hint{font-size:12px;color:var(--muted);line-height:1.5}.danger{color:#a33b2b}.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0)}@media(max-width:600px){.nav{height:60px;padding:0 18px}.local{font-size:11px}main{padding:35px 18px 50px}h1{letter-spacing:-2.5px}.import{padding:17px;gap:11px}.import-icon{width:34px;height:34px}.import-icon svg{width:19px}form#link-form{flex-direction:column}.section-head h2{font-size:28px}.grid{grid-template-columns:1fr;gap:0}}
+</style>
+</head>
+<body>
+<header><div class="nav"><div class="brand"><span class="logo"><svg viewBox="0 0 32 32" fill="none"><rect x="5" y="7" width="22" height="21" rx="4" stroke="currentColor" stroke-width="2.4"/><path d="M10 4v6m12-6v6M5 14h22m-16 6 3 3 7-7" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Eventfolio</div><div class="local"><i></i> Saved on this device</div></div></header>
+<main>
+<section class="intro"><div class="eyebrow"><span></span> PERSONAL TRACKER</div><h1>Your event applications<span>.</span></h1><p>Keep your events, dates and decisions in one place.</p></section>
+<section class="import"><div class="import-icon"><svg viewBox="0 0 24 24" fill="none"><path d="M10 13a4 4 0 0 0 5.7 0l3-3A4 4 0 0 0 13 4.3l-1.7 1.8M14 11a4 4 0 0 0-5.7 0l-3 3A4 4 0 0 0 11 19.7l1.7-1.8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></div>
+<div class="import-body"><h2>Add an event link</h2><p>Paste a public event link to import details. Links are sent to Microlink for extraction.</p>
+<form id="link-form"><label class="sr" for="url">Event URL</label><input id="url" type="url" placeholder="https://example.com/event" required><button id="import-btn" type="submit">Import event <b>↗</b></button></form><div id="message" role="status"></div>
+</div></section>
+<section class="collection"><div class="section-head"><div><div class="eyebrow muted">YOUR COLLECTION</div><h2>Tracked events <span id="count">0</span></h2></div><button class="text-btn" id="manual">+ Add manually</button></div>
+<div id="events"></div>
+</section>
+</main>
+<dialog id="editor"><form id="edit-form"><div class="dialog-head"><div><div class="eyebrow muted">EVENT DETAILS</div><h2 id="dialog-title">Add event</h2></div><button type="button" class="close" id="close" aria-label="Close">×</button></div>
+<label>Event name<input id="name" required maxlength="180"></label>
+<label>Event link<input id="edit-url" type="url" placeholder="https://"></label>
+<div class="grid"><label>Start date &amp; time<input id="start" type="datetime-local"></label><label>End date &amp; time<input id="end" type="datetime-local"></label></div>
+<label>Location or online link<input id="location" placeholder="Venue, city or online"></label>
+<div class="grid"><label>Application status<select id="status"><option>Applied</option><option>Confirmed</option><option>Waitlisted</option><option>Declined</option></select></label><label>Cost<input id="price" placeholder="e.g. Free or $25"></label></div>
+<label>Event description / confirmation details<textarea id="description" rows="4" placeholder="Add agenda, confirmation instructions or other details"></textarea></label>
+<p class="hint">The value summary uses these details. Review imported information before saving.</p>
+<div class="actions"><button type="button" class="text-btn danger" id="delete">Delete</button><button type="submit" class="primary">Save event</button></div>
+</form></dialog>
+<script>const $ = id => document.getElementById(id);
+const fields = ['name','edit-url','start','end','location','status','price','description'];
+let events = [];
+try { events = JSON.parse(localStorage.getItem('eventfolio-events') || '[]'); if (!Array.isArray(events)) events = []; } catch {}
+let editing = null;
+const dialog = $('editor');
+const emptyArt = '<svg viewBox="0 0 80 72" fill="none" aria-hidden="true"><rect x="13" y="14" width="53" height="49" rx="8" fill="#f6e7d8" stroke="#c67b59" stroke-width="1.6"/><path d="M13 28h53M25 9v11m29-11v11" stroke="#b46747" stroke-width="3" stroke-linecap="round"/><rect x="24" y="36" width="8" height="8" rx="2" fill="#d99572"/><rect x="36" y="36" width="8" height="8" rx="2" fill="#e3bda4"/><rect x="48" y="36" width="8" height="8" rx="2" fill="#e3bda4"/><path d="M25 52h17" stroke="#c67b59" stroke-width="2" stroke-linecap="round"/></svg>';
+function save() { localStorage.setItem('eventfolio-events',JSON.stringify(events)); render(); }
+function node(tag,cls,text) { const n=document.createElement(tag); if(cls)n.className=cls; if(text)n.textContent=text; return n; }
+function dateText(v) { if(!v)return ''; const d=new Date(v); return isNaN(d)?v:d.toLocaleString(undefined,{weekday:'short',month:'short',day:'numeric',year:'numeric',hour:'numeric',minute:'2-digit'}); }
+function valueSummary(e) {
+  const d=(e.description||'').toLowerCase(), p=(e.price||'').toLowerCase();
+  const benefits=[];
+  if(/workshop|hands.on|training|learn|tutorial|masterclass|course/.test(d)) benefits.push('hands-on learning');
+  if(/network|meetup|meet peers|community|connect with|mixer/.test(d)) benefits.push('meeting people');
+  if(/career|hiring|recruit|job|internship|employer/.test(d)) benefits.push('career connections');
+  if(/speaker|panel|talk|keynote|conference/.test(d)) benefits.push('talks and ideas');
+  const free=/free|no cost|^(?:[a-z]{3}\s*)?0(?:\.0+)?$/.test(p);
+  const paid=p && !free;
+  let lead=benefits.length ? 'Worth considering for '+benefits.slice(0,3).join(', ')+'.' : 'There is too little agenda information to judge the value yet.';
+  if(free) lead+=' Free admission lowers the cost of attending.';
+  else if(paid) lead+=' Check whether the benefits justify the listed cost ('+e.price+').';
+  if(e.status==='Declined') lead+=' Your application was declined.';
+  else if(e.status==='Applied') lead+=' Attendance is still unconfirmed.';
+  return lead;
+}
+function render() {
+  const box=$('events'); box.replaceChildren(); $('count').textContent=events.length;
+  if(!events.length) { const empty=node('div','empty'); empty.innerHTML=emptyArt+'<h3>No events yet</h3><p>Import a link above or add an event manually.</p>'; box.append(empty); return; }
+  const ordered=[...events].sort((a,b)=>(a.start||'9999').localeCompare(b.start||'9999'));
+  for(const e of ordered) {
+    const card=node('article','event'), top=node('div','event-top');
+    top.append(node('h3','',e.name),node('span','badge',e.status||'Applied')); card.append(top);
+    const meta=node('div','meta');
+    meta.append(node('div','',e.start ? dateText(e.start)+(e.end?' – '+dateText(e.end):'') : 'Date and time not added'));
+    if(e.zone) meta.append(node('div','','Event time offset: '+e.zone));
+    if(e.location)meta.append(node('div','',e.location));
+    if(e.price)meta.append(node('div','','Cost: '+e.price));
+    card.append(meta);
+    if(e.description)card.append(node('p','meta',e.description));
+    const summary=node('div','summary'); summary.append(node('strong','','WORTH ATTENDING?'),document.createTextNode(valueSummary(e))); card.append(summary);
+    const actions=node('div','card-actions'), edit=node('button','text-btn','Edit details');
+    edit.onclick=()=>openEditor(e); actions.append(edit);
+    if(/^https?:\/\//i.test(e.url||'')) { const a=node('a','','Open event ↗'); a.href=e.url; a.target='_blank'; a.rel='noopener noreferrer'; actions.append(a); }
+    card.append(actions); box.append(card);
+  }
+}
+function localInput(s) { const m=String(s||'').match(/^(\d{4}-\d\d-\d\d)[T ](\d\d:\d\d)/); return m ? m[1]+'T'+m[2] : ''; }
+function openEditor(e=null, imported=null) {
+  editing=e?.id || null;
+  const data=e || imported || {};
+  $('dialog-title').textContent=e?'Edit event':'Add event';
+  $('name').value=data.name||data.title||'';
+  $('edit-url').value=data.url||'';
+  $('start').value=localInput(data.start); $('end').value=localInput(data.end);
+  $('location').value=data.location||''; $('status').value=data.status||'Applied';
+  $('price').value=data.price||'';
+  $('description').value=(data.eventState ? 'Event page status: '+data.eventState+'\n' : '')+(data.description||'');
+  const offset=String(data.start||'').match(/(Z|[+-]\d\d:\d\d)$/);
+  dialog.dataset.zone=data.zone || (offset ? offset[1] : '');
+  $('delete').hidden=!e; dialog.showModal();
+}
+$('manual').onclick=()=>openEditor();
+$('close').onclick=()=>dialog.close();
+$('delete').onclick=()=>{ if(editing && confirm('Delete this event from your tracker?')) { events=events.filter(e=>e.id!==editing); save(); dialog.close(); } };
+$('edit-form').onsubmit=ev=>{
+  ev.preventDefault();
+  if($('start').value && $('end').value && $('end').value<$('start').value) { $('end').setCustomValidity('End must be after the start.'); $('end').reportValidity(); return; }
+  const e={id:editing||crypto.randomUUID(),name:$('name').value.trim(),url:$('edit-url').value.trim(),start:$('start').value,end:$('end').value,location:$('location').value.trim(),status:$('status').value,price:$('price').value.trim(),description:$('description').value.trim(),zone:dialog.dataset.zone};
+  if(!e.name)return;
+  if(editing) events=events.map(x=>x.id===editing?e:x); else events.push(e);
+  save(); dialog.close(); $('url').value=''; $('message').textContent='Event saved.';
+};
+$('end').oninput=()=>$('end').setCustomValidity('');
+
+$('link-form').onsubmit=async ev=>{
+  ev.preventDefault(); const url=$('url').value.trim();
+  try { if(!['https:','http:'].includes(new URL(url).protocol)) throw Error(); }
+  catch { $('message').textContent='Enter a complete event URL.'; return; }
+  $('import-btn').disabled=true; $('import-btn').textContent='Importing…';
+  $('message').textContent='Reading public event page…';
+  try {
+    const q=new URLSearchParams({url,text:'true',
+      'data.startMeta.selector':'meta[property="event:start_time"], meta[itemprop="startDate"]',
+      'data.startMeta.attr':'content',
+      'data.startTime.selector':'time[datetime]',
+      'data.startTime.attr':'datetime',
+      'data.endMeta.selector':'meta[property="event:end_time"], meta[itemprop="endDate"]',
+      'data.endMeta.attr':'content',
+      'data.place.selector':'[itemprop="location"]',
+      'data.place.attr':'text'
+    });
+    const r=await fetch('https://api.microlink.io/?'+q.toString(),{signal:AbortSignal.timeout(45000)});
+    const result=await r.json();
+    if(!r.ok || result.status!=='success' || !result.data) throw Error('The import service could not read this page.');
+    const d=result.data;
+    let start=d.startMeta || d.startTime || '';
+    let end=d.endMeta || '';
+    const content=String(d.text||'');
+    if(!start) {
+      const iso=content.match(/\b\d{4}-\d{2}-\d{2}T\d{2}:\d{2}(?::\d{2})?(?:Z|[+-]\d{2}:\d{2})?/);
+      if(iso) start=iso[0];
+    }
+    const description=String(d.description || content).slice(0,1800);
+    if(!d.title && !description && !start) throw Error('No readable event details were found.');
+    openEditor(null,{url,title:d.title||'',start,end,location:typeof d.place==='string'?d.place:'',description});
+    $('message').textContent='Review the imported details before saving.';
+  } catch(err) {
+    $('message').textContent='Import unavailable. Enter the details manually.';
+    openEditor(null,{url});
+  } finally {
+    $('import-btn').disabled=false; $('import-btn').innerHTML='Import event <b>↗</b>';
+  }
+};
+render();
+</script>
+</body></html>
