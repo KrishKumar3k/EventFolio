@@ -1,6 +1,20 @@
-﻿# EventFolio
+# EventFolio
 
 A simple, single-page event application tracker.
+
+## Screenshots
+
+### Dashboard and link import
+
+![EventFolio dashboard](screenshots/dashboard.png)
+
+### Review event details
+
+![Event details form](screenshots/event-details.png)
+
+### Tracked event and value summary
+
+![Tracked event with value summary](screenshots/tracked-event.png)
 
 ## Run
 
